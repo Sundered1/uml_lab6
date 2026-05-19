@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Bouml (http://bouml.free.fr/) -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="831" height="581" version="1.1" xmlns="http://www.w3.org/2000/svg">
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="530" y="97" width="3" height="85" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="380" y="179" width="153" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="376" y="93" width="154" height="86" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-weight="bold" font-style="italic" text-anchor="middle" x="453" y="103">BaseData</text>
+	<line stroke="black" stroke-opacity="1" x1="376" y1="110" x2="530" y2="110" />
+	<line stroke="black" stroke-opacity="1" x1="376" y1="118" x2="530" y2="118" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="380" y="128">&lt;&lt;constructor&gt;&gt;</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="473" y="128">BaseData()</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="380" y="143">~BaseData()</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-style="italic" x="380" y="158">print() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-style="italic" x="380" y="173">input() : void</text>
+</g>
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="815" y="218" width="3" height="125" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="599" y="340" width="219" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="595" y="214" width="220" height="126" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-weight="bold" text-anchor="middle" x="705" y="224">IntData</text>
+	<line stroke="black" stroke-opacity="1" x1="595" y1="231" x2="815" y2="231" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="241">m_data : int</text>
+	<line stroke="black" stroke-opacity="1" x1="595" y1="248" x2="815" y2="248" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="258">&lt;&lt;constructor&gt;&gt;</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="692" y="258">IntData(in data : int = 0)</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="273">~IntData()</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="288">print() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="303">input() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="318">setData(in data : int) : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="599" y="333">getData() : int</text>
+</g>
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="591" y="443" width="3" height="125" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="487" y="565" width="107" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="483" y="439" width="108" height="126" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-weight="bold" text-anchor="middle" x="537" y="449">IntArray</text>
+	<line stroke="black" stroke-opacity="1" x1="483" y1="456" x2="591" y2="456" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="466">arr : IntData*</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="481">&lt;&lt;null&gt;&gt;</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="541" y="481">null : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="496">size : int</text>
+	<line stroke="black" stroke-opacity="1" x1="483" y1="503" x2="591" y2="503" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="513">IntArray() : int</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="528">~IntArray()()</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="543">input()() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="487" y="558">print()() : void</text>
+</g>
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="355" y="251" width="3" height="125" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="89" y="373" width="269" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="85" y="247" width="270" height="126" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-weight="bold" text-anchor="middle" x="220" y="257">DoubleData</text>
+	<line stroke="black" stroke-opacity="1" x1="85" y1="264" x2="355" y2="264" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="274">m_data : double</text>
+	<line stroke="black" stroke-opacity="1" x1="85" y1="281" x2="355" y2="281" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="291">&lt;&lt;constructor&gt;&gt;</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="182" y="291">DoubleData(in data : double = 0.0)</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="306">~DoubleData()</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="321">print() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="336">input() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="351">setData(in data : double) : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="89" y="366">getData() : double</text>
+</g>
+<g>
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="384" y="447" width="3" height="109" />
+	<rect fill="#cbcbcb" stroke="none" stroke-opacity="1" x="290" y="553" width="97" height="3" />
+	<rect fill="#ffffc0" stroke="black" stroke-width="1" stroke-opacity="1" x="286" y="443" width="98" height="110" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" font-weight="bold" text-anchor="middle" x="335" y="453">DoubleArray</text>
+	<line stroke="black" stroke-opacity="1" x1="286" y1="460" x2="384" y2="460" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="290" y="470">arr : DoubleData*</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="290" y="485">size : int</text>
+	<line stroke="black" stroke-opacity="1" x1="286" y1="492" x2="384" y2="492" />
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="290" y="502">DoubleArray() : int</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="290" y="517">~DoubleArray()()</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="290" y="532">input() : void</text>
+	<text font-family="MS Shell Dlg 2" font-size="8" fill="#000000" xml:space="preserve" x="290" y="547">print() : void</text>
+</g>
+<g>
+	<line stroke="#000000" stroke-opacity="1" x1="301" y1="442" x2="264" y2="382" />
+	<line stroke="#000000" stroke-opacity="1" x1="261" y1="377" x2="259" y2="385" />
+	<line stroke="#000000" stroke-opacity="1" x1="261" y1="377" x2="269" y2="378" />
+	<line stroke="#000000" stroke-opacity="1" x1="259" y1="385" x2="269" y2="378" />
+</g>
+<g>
+	<line stroke="#000000" stroke-opacity="1" x1="586" y1="438" x2="651" y2="348" />
+	<line stroke="#000000" stroke-opacity="1" x1="655" y1="344" x2="646" y2="345" />
+	<line stroke="#000000" stroke-opacity="1" x1="655" y1="344" x2="656" y2="352" />
+	<line stroke="#000000" stroke-opacity="1" x1="646" y1="345" x2="656" y2="352" />
+</g>
+<g>
+	<line stroke="#000000" stroke-opacity="1" x1="594" y1="215" x2="539" y2="183" />
+	<line stroke="#000000" stroke-opacity="1" x1="534" y1="181" x2="536" y2="189" />
+	<line stroke="#000000" stroke-opacity="1" x1="534" y1="181" x2="542" y2="178" />
+	<line stroke="#000000" stroke-opacity="1" x1="536" y1="189" x2="542" y2="178" />
+</g>
+<g>
+	<line stroke="#000000" stroke-opacity="1" x1="307" y1="246" x2="386" y2="186" />
+	<line stroke="#000000" stroke-opacity="1" x1="391" y1="183" x2="382" y2="181" />
+	<line stroke="#000000" stroke-opacity="1" x1="391" y1="183" x2="389" y2="191" />
+	<line stroke="#000000" stroke-opacity="1" x1="382" y1="181" x2="389" y2="191" />
+</g>
+</svg>
